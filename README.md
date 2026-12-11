@@ -43,7 +43,19 @@
 |------------ |------------ | ------------ | ------------ |------------ |
 
 
+.
 
+
+وجدتُ **رابطين رسميين من يوداسيتي** يظهر فيهما اسمكِ، أحدهما يوثّق دوركِ **قائدة جلسات تعليمية** والآخر يظهر عملكِ **مرشدةً لدى يوداسيتي**.
+
+| المصدر | ما يظهر عن عملكِ | الرابط |
+|---:|---:|---:|
+| مدوّنة يوداسيتي الرسمية | مقال باسمكِ يذكر دوركِ **قائدة جلسات تعليمية (Session Lead)** في برنامج **Business Analytics Nanodegree**. [Udacity](https://www.udacity.com/blog/never-stop-being-a-student-with-session-lead-nancy-al-aswad/?utm_source=chatgpt.com) | [قراءة المقال](https://www.udacity.com/blog/never-stop-being-a-student-with-session-lead-nancy-al-aswad/) |
+| صفحة فيديو رسمية على موقع يوداسيتي | يعرّفكِ وصف الفيديو باسم **Nancy Al Aswad** وبصفتكِ **Udacity Mentor**، وتشرحين فيه مشروعًا تطبيقيًا من برنامج **Generative AI Nanodegree**. [Udacity](https://www.udacity.com/video/project-walkthrough-inpainting?utm_source=chatgpt.com) | [صفحة الفيديو على يوداسيتي](https://www.udacity.com/video/project-walkthrough-inpainting) · [المشاهدة على YouTube](https://www.youtube.com/watch?v=fvP6dD3nZCk) |
+| منشور Elaf Alsharyufi على LinkedIn | تذكركِ بالاسم بصفتكِ مرشدتها وتشكر دعمكِ خلال برنامج تحليل الأعمال المقدّم من يوداسيتي بالتعاون مع مسك. [12 comments](https://www.linkedin.com/posts/ealsharyufi_businessanalytics-miskacademy-udacity-activity-6781633505672613888-ohBo?utm_source=chatgpt.com) | [قراءة المنشور](https://www.linkedin.com/posts/ealsharyufi_businessanalytics-miskacademy-udacity-activity-6781633505672613888-ohBo) |
+| منشور Ghalyah Alomary على LinkedIn | تشكركِ بالاسم على دعمها خلال برنامج **Business Analytics Nanodegree**. [26 comments](https://www.linkedin.com/posts/ghalyah-alomary_businessanalytics-datavisualization-tableau-activity-6850417774779498496-nkjY?utm_source=chatgpt.com) | [قراءة المنشور](https://www.linkedin.com/posts/ghalyah-alomary_businessanalytics-datavisualization-tableau-activity-6850417774779498496-nkjY) |
+
+**لإرفاق الروابط مع السيرة الذاتية، استخدمي المقال الرسمي لدور Session Lead والفيديو الرسمي لدور Udacity Mentor.** هذان الرابطان يوثّقان الدورين، وتبقى تواريخ العمل وبقية المسميات بحاجة إلى شهادة خبرة أو وثيقة من يوداسيتي.
 
 .
 
